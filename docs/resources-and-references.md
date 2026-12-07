@@ -22,6 +22,7 @@ These references are especially useful for 2025-2026 style interviews focused on
 7. [Chip Huyen blog](https://huyenchip.com/blog/)
 8. [n8n official site](https://n8n.io/)
 9. [n8n documentation](https://docs.n8n.io/)
+10. [The LLM coding sheet: 30 from-scratch problems with in-browser tests](https://build-ai-from-scratch.vercel.app/problems/)
 
 ## Additional Topics
 
